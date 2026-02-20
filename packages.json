@@ -1,0 +1,18 @@
+[
+    {
+        "package": "bcdata",
+        "url": "https://github.com/bcgov/bcdata"
+    },
+    {
+        "package": "bcmaps",
+        "url": "https://github.com/bcgov/bcmaps"
+    },
+    {
+        "package": "rmapshaper",
+        "url": "https://github.com/ateucher/rmapshaper"
+    },
+    {
+        "package": "lutz",
+        "url": "https://github.com/ateucher/lutz"
+    }
+]
